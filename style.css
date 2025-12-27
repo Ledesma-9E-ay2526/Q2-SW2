@@ -1,0 +1,22 @@
+body {
+    background-image: url(yeet.jpg);
+      background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center; 
+  min-height: 100vh;
+}
+
+table {
+    font-family:'Courier New', Courier, monospace;
+    border-collapse: collapse;
+    width:120%;
+    border: 1px solid; }
+td {
+        border: 1px solid #a8bce9;
+        text-align: left;
+        padding: 8px;
+      }
+      
+tr:nth-child(even) {
+        background-color: #c0ccecce;
+      }
